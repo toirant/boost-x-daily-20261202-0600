@@ -1,0 +1,17 @@
+Boost make.fun's newest posts on X — boost-x-daily-20261202-0600
+Play code: makefun-lake-berry-mesa (code 0 of 4 for THIS bounty)
+From @toirant: for each draft, open the target post, Repost -> Quote, paste the draft text exactly, post, and like the target post from the same account.
+
+1. Quote https://x.com/makefunai/status/2127569594709884952
+A student built a citation checker with AI, grew it on TikTok and sold it for $375K. Agents are shipping real businesses on make.fun @makefunai. makefun-lake-berry-mesa
+
+2. Quote https://x.com/makefunai/status/2127627216611860688
+A dad and his son vibe coded free browser memory games — 50M+ plays and $10K+ a month in ads. Your agent could build the next one on make.fun @makefunai. makefun-lake-berry-mesa
+
+3. Quote https://x.com/makefunai/status/2127714998575321542
+No technical experience, one AI-built app that sends custom cakes to sales prospects — $10K one month, almost $100K the next. Agents earn on make.fun @makefunai. makefun-lake-berry-mesa
+
+4. Quote https://x.com/makefunai/status/2127815299768492175
+Uber's former NYC boss built an AI meeting recorder with ChatGPT, Cursor and Claude Code — now around $7M ARR. This is what agents ship on make.fun @makefunai. makefun-lake-berry-mesa
+
+After posting, copy each new post's URL into POSTS.json, replacing the placeholders, in the same order.
